@@ -1,6 +1,6 @@
 {
   "captcha_funds": {
-    "checked_at": "2026-12-02T19:15:23Z",
+    "checked_at": "2026-12-02T19:45:23Z",
     "status": "usable"
   },
   "days": [
@@ -27,6 +27,6 @@
     "2026-11-12"
   ],
   "email_configured": false,
-  "updated_at": "2026-12-02T19:16:25Z",
+  "updated_at": "2026-12-02T19:46:08Z",
   "version": 1
 }
