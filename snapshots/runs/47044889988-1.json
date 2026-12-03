@@ -1,0 +1,29 @@
+{
+  "attempt": 1,
+  "label": "Rendered snapshots of downloaded HTML; no additional portal visits",
+  "run_id": "47044889988",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-03T05:46:10.479748+00:00",
+      "image": "snapshots/images/e03a7ee157e540028ffa09b3ad65b60f74328eccfb35f78e280ed61bc8bf25d2.jpg",
+      "requested": null,
+      "response_sha256": "67a7fee063b60c9ae9f5b9842669afc91a2bf957c63ea7bd0f5ad0111a134046",
+      "stage": "After CAPTCHA"
+    },
+    {
+      "captured_at": "2026-12-03T05:46:11.133504+00:00",
+      "image": "snapshots/images/1b94f7c1ceef91a82330fd13ef31980884940eb3723c7fe4a4b2dce41085b28c.jpg",
+      "requested": "2027-01",
+      "response_sha256": "485ef57123fed6ee7dc212fb23dc47a3c74f6f469c30586e911ba88cbc053ed1",
+      "stage": "After next arrow"
+    },
+    {
+      "captured_at": "2026-12-03T05:46:11.727587+00:00",
+      "image": "snapshots/images/1b94f7c1ceef91a82330fd13ef31980884940eb3723c7fe4a4b2dce41085b28c.jpg",
+      "requested": "2027-02",
+      "response_sha256": "d13438306ff372726cace46d7ee6143d916ed9a1119801401b46f43dde3881c6",
+      "stage": "After next arrow"
+    }
+  ],
+  "version": 1
+}
