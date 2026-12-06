@@ -5,6 +5,43 @@
       "attempt": 1,
       "calendar_checked": true,
       "captcha_funds_status": "usable",
+      "checked_at": "2026-12-06T12:15:46.792443+00:00",
+      "coverage": "current local month onward until blocked, with a 24-arrow safety limit",
+      "dates": [],
+      "email_configured": false,
+      "error": null,
+      "finished_at": "2026-12-06T12:16:03Z",
+      "id": "47648214407:1",
+      "months": [
+        {
+          "checked": true,
+          "dates": [],
+          "month": "2026-12"
+        },
+        {
+          "checked": true,
+          "dates": [],
+          "month": "2027-01"
+        }
+      ],
+      "navigation_note": "Tried 2027-02 once; the portal stayed on 2027-01. 2027-02 was not checked.",
+      "notification_error": null,
+      "reason": null,
+      "run_id": "47648214407",
+      "run_url": "https://github.com/BerkeEmerce/rktermin-visa-monitor/actions/runs/47648214407/attempts/1",
+      "scheduler": "cron-job.org",
+      "snapshot_capture_error": null,
+      "snapshot_manifest": "snapshots/runs/47648214407-1.json",
+      "source": "automatic",
+      "started_at": "2026-12-06T12:15:21Z",
+      "status": "UNAVAILABLE",
+      "trigger": "workflow_dispatch",
+      "workflow_conclusion": "success"
+    },
+    {
+      "attempt": 1,
+      "calendar_checked": true,
+      "captcha_funds_status": "usable",
       "checked_at": "2026-12-06T11:45:43.932023+00:00",
       "coverage": "current local month onward until blocked, with a 24-arrow safety limit",
       "dates": [],
